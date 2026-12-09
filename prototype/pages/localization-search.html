@@ -1,43 +1,143 @@
 <!doctype html>
 <html lang="uk">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <title>Пошук за локалізацією — Де дивитися</title>
-  <link rel="stylesheet" href="../css/reset.css"><link rel="stylesheet" href="../css/tokens.css"><link rel="stylesheet" href="../css/base.css"><link rel="stylesheet" href="../css/layout.css"><link rel="stylesheet" href="../css/components.css"><link rel="stylesheet" href="../css/pages.css"><link rel="stylesheet" href="../css/utilities.css">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/utilities.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Перейти до основного вмісту</a>
-<header class="site-header"><div class="container">
-  <div class="site-header__row">
-    <a class="wordmark" href="home.html">Де дивитися</a>
-    <form class="global-search" role="search" aria-label="Глобальний пошук"><label class="visually-hidden" for="global-search">Пошук фільму або серіалу</label><input id="global-search" type="search" placeholder="Знайти фільм або серіал" disabled></form>
-    <details class="mobile-menu"><summary>Меню</summary><nav aria-label="Мобільна навігація"><a href="home.html">Головна</a><a href="search-title.html">Знайти твір</a><a href="service-catalog.html">Каталог сервісу</a><a href="localization-search.html" aria-current="page">За локалізацією</a></nav></details>
+<header class="site-header">
+  <div class="container">
+    <div class="site-header__row">
+      <a class="wordmark" href="home.html">Де дивитися</a>
+      <form class="global-search" role="search" aria-label="Глобальний пошук">
+        <label class="visually-hidden" for="global-search">Пошук фільму або серіалу</label>
+        <input id="global-search" type="search" placeholder="Знайти фільм або серіал" disabled>
+      </form>
+      <details class="mobile-menu">
+        <summary>Меню</summary>
+        <nav aria-label="Мобільна навігація">
+          <a href="home.html">Головна</a>
+          <a href="search-title.html">Знайти твір</a>
+          <a href="service-catalog.html">Каталог сервісу</a>
+          <a href="localization-search.html" aria-current="page">За локалізацією</a>
+        </nav>
+      </details>
+    </div>
+    <nav class="desktop-nav" aria-label="Основна навігація">
+      <a href="home.html">Головна</a>
+      <a href="search-title.html">Знайти твір</a>
+      <a href="service-catalog.html">Каталог сервісу</a>
+      <a href="localization-search.html" aria-current="page">За локалізацією</a>
+    </nav>
   </div>
-  <nav class="desktop-nav" aria-label="Основна навігація"><a href="home.html">Головна</a><a href="search-title.html">Знайти твір</a><a href="service-catalog.html">Каталог сервісу</a><a href="localization-search.html" aria-current="page">За локалізацією</a></nav>
-</div></header>
+</header>
+
 <main id="main" class="container page-content">
   <p class="eyebrow">СЦЕНАРІЙ 03 / ПОШУК ЗА ЛОКАЛІЗАЦІЄЮ</p>
   <h1>Знайти кіно українською</h1>
-  <p class="lead measure">Оберіть українське аудіо або субтитри. Доступність перевіряється окремо для вибраної країни та сервісу.</p>
-  <p class="demo-note">Поля й результати — демонстраційний макет. Дані не отримуються від реальних стримінгових сервісів.</p>
-  <form class="filter-form" aria-label="Демонстраційні параметри пошуку за мовою">
+  <p class="lead measure">Оберіть тип локалізації — аудіо або субтитри — та знайдіть твори, де джерело зазначає українську мову для потрібної країни й сервісу.</p>
+  <p class="demo-note">Статична демонстрація: фільтри вимкнені. Назви творів реальні, але сервіс, країна та мовні значення у результатах умовні.</p>
+
+  <form class="filter-form" aria-label="Фільтри пошуку за локалізацією">
     <div class="filters-row">
-      <div class="field"><label for="local-country">Країна</label><select id="local-country" disabled><option selected>Україна</option><option>Чехія</option></select></div>
-      <div class="field"><label for="local-language">Мова</label><select id="local-language" disabled><option selected>Українська</option></select></div>
-      <div class="field"><label for="local-kind">Тип локалізації</label><select id="local-kind" disabled><option selected>Аудіо</option><option>Субтитри</option></select></div>
-      <div class="field"><label for="local-service">Стримінговий сервіс</label><select id="local-service" disabled><option selected>Усі сервіси</option></select></div>
+      <div class="field">
+        <label for="local-country">Країна</label>
+        <select id="local-country" disabled>
+          <option selected>Україна</option>
+          <option>Чехія</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="local-type">Тип локалізації</label>
+        <select id="local-type" disabled>
+          <option selected>Аудіо</option>
+          <option>Субтитри</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="local-language">Мова</label>
+        <select id="local-language" disabled>
+          <option selected>Українська</option>
+          <option>Англійська</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="local-service">Стримінговий сервіс</label>
+        <select id="local-service" disabled>
+          <option selected>Усі сервіси</option>
+          <option>Сервіс (демо)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="local-work-type">Тип твору</label>
+        <select id="local-work-type" disabled>
+          <option selected>Усі твори</option>
+          <option>Фільми</option>
+          <option>Серіали</option>
+        </select>
+      </div>
     </div>
   </form>
+  <p class="filter-note">Мова й тип локалізації — різні фільтри. «Українська» разом із «Аудіо» шукає аудіодоріжки; для субтитрів потрібно окремо вибрати «Субтитри».</p>
+
   <section class="section-block" aria-labelledby="local-results">
-    <div class="results-heading"><h2 id="local-results">Твори з українським аудіо</h2><p class="text-secondary">2 демонстраційні записи</p></div>
-    <p class="notice notice--info"><strong>Важливо.</strong> «Аудіо: українська» не означає автоматично «дубляж». Тип доріжки буде показано лише за наявності прямого поля джерела.</p>
+    <div class="results-heading">
+      <div>
+        <h2 id="local-results">Твори з українським аудіо</h2>
+        <p class="results-count">2 демонстраційні результати</p>
+      </div>
+      <div class="results-controls">
+        <div class="field field--sort">
+          <label for="local-sort">Сортувати</label>
+          <select id="local-sort" disabled>
+            <option selected>За релевантністю</option>
+            <option>Від найновіших</option>
+            <option>Від найстаріших</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <p class="notice notice--info"><strong>Важливо.</strong> «Аудіо: українська» не означає автоматично дубляж, багатоголосе чи закадрове озвучення. Тип доріжки показується лише тоді, коли джерело прямо передає його окремим полем.</p>
+
     <div class="result-list">
-      <article class="result-item"><a class="result-link" href="title.html"><span class="result-title">Назва фільму (демо)</span><span class="result-meta">Фільм · Демонстраційний запис</span><span class="result-summary">Аудіо: українська · Тип доріжки: не зазначено.</span></a></article>
-      <article class="result-item"><a class="result-link" href="title.html"><span class="result-title">Назва серіалу (демо)</span><span class="result-meta">Серіал · Демонстраційний запис</span><span class="result-summary">Аудіо: українська · Поля наведені лише для прикладу компонента.</span></a></article>
+      <article class="result-item">
+        <a class="result-link" href="title.html">
+          <span class="result-title">Шрек 2</span>
+          <span class="result-meta">Фільм · 2004</span>
+          <span class="result-summary">Сервіс (демо) · Україна · Аудіо: українська (демо) · Тип доріжки не зазначено.</span>
+        </a>
+      </article>
+      <article class="result-item">
+        <a class="result-link" href="title.html">
+          <span class="result-title">Історія іграшок 2</span>
+          <span class="result-meta">Фільм · 1999</span>
+          <span class="result-summary">Сервіс (демо) · Україна · Аудіо: українська (демо) · Повнота списку мов невідома.</span>
+        </a>
+      </article>
     </div>
   </section>
-  <section class="section-block measure"><h2>Коли даних недостатньо</h2><p>Якщо джерело повернуло порожній масив мов або не гарантує повноту списку доріжок, правильне повідомлення — «Немає даних про українське аудіо», а не «українського аудіо немає».</p></section>
+
+  <section class="section-block measure">
+    <h2>Коли мову не підтверджено</h2>
+    <p>Якщо джерело не надало поля аудіо, не підтримує його або повернуло неповний список, це не можна трактувати як доказ відсутності української доріжки. У видачі мають залишатися лише підтверджені збіги, а обмеження джерела потрібно пояснювати окремо.</p>
+  </section>
 </main>
-<footer class="site-footer"><div class="container"><p><a href="home.html">Повернутися на головну</a> · <a href="../index.html">Дизайн-система</a></p></div></footer>
+
+<footer class="site-footer">
+  <div class="container">
+    <p><a href="home.html">Повернутися на головну</a> · <a href="../index.html">Дизайн-система</a></p>
+  </div>
+</footer>
 </body>
 </html>
