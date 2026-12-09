@@ -1,4 +1,4 @@
-# QA-004 — Перевірити дизайн-систему у браузерах та assistive technology
+# QA-001 / QA-002 — Перевірити дизайн-систему у браузерах та assistive technology
 
 - **Priority:** P1
 - **Complexity:** M
@@ -24,4 +24,4 @@
 - Довгі назви не обрізаються.
 - Кожен дефект має кроки відтворення й disposition.
 
-**Статус:** не виконано. Браузер та assistive technology у цьому завданні не запускалися.
+**Статус:** не виконано. Цей task specification охоплює QA-001 (browser/responsive audit) та QA-002 (WCAG/accessibility audit) із BACKLOG.md. Браузер та assistive technology у цьому завданні не запускалися.
