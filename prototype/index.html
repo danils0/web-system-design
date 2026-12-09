@@ -15,21 +15,36 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Перейти до основного вмісту</a>
-<header class="site-header"><div class="container">
-  <div class="site-header__row">
-    <a class="wordmark" href="pages/home.html">Де дивитися</a>
-    <form class="global-search" role="search" aria-label="Глобальний пошук"><label class="visually-hidden" for="global-search">Пошук фільму або серіалу</label><input id="global-search" type="search" placeholder="Знайти фільм або серіал" disabled></form>
-    <details class="mobile-menu"><summary>Меню</summary><nav aria-label="Мобільна навігація">
-      <a href="pages/home.html">Головна</a><a href="pages/search-title.html">Знайти твір</a><a href="pages/service-catalog.html">Каталог сервісу</a><a href="pages/localization-search.html">За локалізацією</a>
-    </nav></details>
+<header class="site-header">
+  <div class="container">
+    <div class="site-header__row">
+      <a class="wordmark" href="pages/home.html">Де дивитися</a>
+      <form class="global-search" role="search" aria-label="Глобальний пошук">
+        <label class="visually-hidden" for="global-search">Пошук фільму або серіалу</label>
+        <input id="global-search" type="search" placeholder="Знайти фільм або серіал" disabled>
+      </form>
+      <details class="mobile-menu">
+        <summary>Меню</summary>
+        <nav aria-label="Мобільна навігація">
+          <a href="pages/home.html">Головна</a>
+          <a href="pages/search-title.html">Знайти твір</a>
+          <a href="pages/service-catalog.html">Каталог сервісу</a>
+          <a href="pages/localization-search.html">За локалізацією</a>
+        </nav>
+      </details>
+    </div>
+    <nav class="desktop-nav" aria-label="Основна навігація">
+      <a href="pages/home.html">Головна</a>
+      <a href="pages/search-title.html">Знайти твір</a>
+      <a href="pages/service-catalog.html">Каталог сервісу</a>
+      <a href="pages/localization-search.html">За локалізацією</a>
+      <a href="#components" aria-current="page">Дизайн-система</a>
+    </nav>
   </div>
-  <nav class="desktop-nav" aria-label="Основна навігація">
-    <a href="pages/home.html">Головна</a><a href="pages/search-title.html">Знайти твір</a><a href="pages/service-catalog.html">Каталог сервісу</a><a href="pages/localization-search.html">За локалізацією</a><a href="#components" aria-current="page">Дизайн-система</a>
-  </nav>
-</div></header>
+</header>
 
 <main id="main" class="container page-content">
-  <p class="eyebrow">ДИЗАЙН-СИСТЕМА / ВЕРСІЯ 01 / 09.12.2026</p>
+  <p class="eyebrow">ДИЗАЙН-СИСТЕМА / ВЕРСІЯ 02 / 09.12.2026</p>
   <h1>Гостинний довідник</h1>
   <p class="lead measure">Інтерфейс починається не з постера. Він починається з питання: де доступний твір, у якій країні та якою мовою його можна подивитися?</p>
   <p class="demo-note">Це візуальний каталог і статичний HTML/CSS-прототип. Пошук і фільтри не підключені до бази даних. Демонстраційні значення не є підтвердженням availability.</p>
@@ -49,9 +64,18 @@
   <section class="section-block" id="vision" aria-labelledby="vision-title">
     <h2 id="vision-title">Візуальна ідея</h2>
     <div class="scenario-grid">
-      <article class="scenario-item"><h3>Зрозумілий маршрут</h3><p>Три сценарії мають однакову візуальну вагу. Відвідувач одразу бачить, куди рухатися.</p></article>
-      <article class="scenario-item"><h3>Точні відомості</h3><p>Доступність, аудіо та субтитри — окремі факти з конкретного джерела.</p></article>
-      <article class="scenario-item"><h3>Спокійна форма</h3><p>Системні шрифти, нативні елементи й природний потік документа замість карткового шаблону.</p></article>
+      <article class="scenario-item">
+        <h3>Зрозумілий маршрут</h3>
+        <p>Три сценарії мають однакову візуальну вагу. Відвідувач одразу бачить, куди рухатися.</p>
+      </article>
+      <article class="scenario-item">
+        <h3>Точні відомості</h3>
+        <p>Доступність, аудіо та субтитри — окремі факти з конкретного джерела.</p>
+      </article>
+      <article class="scenario-item">
+        <h3>Спокійна форма</h3>
+        <p>Системні шрифти, нативні елементи й природний потік документа замість карткового шаблону.</p>
+      </article>
     </div>
   </section>
 
@@ -63,8 +87,8 @@
       <div class="swatch-sample"><span class="swatch swatch--text"></span><strong>CanvasText</strong><small>Основний текст</small></div>
       <div class="swatch-sample"><span class="swatch swatch--accent"></span><strong>Accent</strong><small>Посилання й дії</small></div>
       <div class="swatch-sample"><span class="swatch swatch--border"></span><strong>Border</strong><small>Межі контролів</small></div>
-      <div class="swatch-sample"><span class="swatch swatch--success"></span><strong>Success</strong><small>Успішний стан</small></div>
-      <div class="swatch-sample"><span class="swatch swatch--warning"></span><strong>Warning</strong><small>Попередження</small></div>
+      <div class="swatch-sample"><span class="swatch swatch--success"></span><strong>Success</strong><small>Успіх</small></div>
+      <div class="swatch-sample"><span class="swatch swatch--warning"></span><strong>Warning</strong><small>Увага</small></div>
       <div class="swatch-sample"><span class="swatch swatch--error"></span><strong>Error</strong><small>Помилка</small></div>
     </div>
   </section>
@@ -76,7 +100,7 @@
       <p class="sample-type-h2">Назва розділу — H2</p>
       <p class="sample-type-h3">Назва пропозиції — H3</p>
       <p>Основний текст пояснює, що саме доступне та за яких умов. Він не повинен вимагати відвідувача розшифровувати піктограми або кольори.</p>
-      <p class="text-secondary">Допоміжний текст: країна, тип твору, дата оновлення та походження даних.</p>
+      <p class="text-secondary">Допоміжний текст: країна, тип твору, дата перевірки та походження даних.</p>
       <p><a href="#components">Приклад звичайного посилання</a></p>
     </div>
   </section>
@@ -96,44 +120,89 @@
   <section class="section-block" id="layout" aria-labelledby="layout-title">
     <h2 id="layout-title">Компонування</h2>
     <p>Три сценарії використовують спільну ширину контейнера, але кожен блок отримує місце відповідно до змісту. На вузькому екрані колонки складаються.</p>
-    <div class="layout-sample"><div>Контентна область</div><div>Контентна область</div><div>Контентна область</div></div>
+    <div class="layout-sample">
+      <div>Контентна область</div>
+      <div>Контентна область</div>
+      <div>Контентна область</div>
+    </div>
   </section>
 
   <section class="section-block" id="components" aria-labelledby="components-title">
     <h2 id="components-title">Компоненти</h2>
     <h3>Навігація</h3>
-    <p class="inline-links"><a href="pages/home.html">Головна</a><a href="pages/search-title.html">Знайти твір</a><a href="pages/localization-search.html">За локалізацією</a></p>
+    <p class="inline-links">
+      <a href="pages/home.html">Головна</a>
+      <a href="pages/search-title.html">Знайти твір</a>
+      <a href="pages/localization-search.html">За локалізацією</a>
+    </p>
 
     <h3>Дії</h3>
-    <div class="control-samples"><a class="action-link" href="pages/search-title.html">Перейти до пошуку</a><button type="button" disabled>Демонстраційна кнопка</button></div>
+    <div class="control-samples">
+      <a class="action-link" href="pages/search-title.html">Перейти до пошуку</a>
+      <button type="button" disabled>Демонстраційна кнопка</button>
+    </div>
     <p class="helper-text">Кнопка вимкнена, оскільки статичний каталог не має бізнес-дії. Перехід за посиланням працює.</p>
 
     <h3>Поля</h3>
     <div class="form-samples">
-      <div class="field"><label for="sample-search">Пошукове поле</label><input id="sample-search" type="search" placeholder="Назва фільму або серіалу" disabled></div>
-      <div class="field"><label for="sample-country">Країна</label><select id="sample-country" disabled><option selected>Україна</option><option>Чехія</option></select></div>
-      <div class="field"><label for="sample-language">Мова</label><select id="sample-language" disabled><option selected>Українська</option><option>Англійська</option></select></div>
+      <div class="field">
+        <label for="sample-search">Пошукове поле</label>
+        <input id="sample-search" type="search" placeholder="Назва фільму або серіалу" disabled>
+      </div>
+      <div class="field">
+        <label for="sample-country">Країна</label>
+        <select id="sample-country" disabled><option selected>Україна</option><option>Чехія</option></select>
+      </div>
+      <div class="field">
+        <label for="sample-language">Мова</label>
+        <select id="sample-language" disabled><option selected>Українська</option><option>Англійська</option></select>
+      </div>
     </div>
     <p class="helper-text">Поля показують нативну стилістику. Вони не фільтрують демонстраційний каталог.</p>
 
     <h3>Рядок результату</h3>
     <div class="result-list">
-      <article class="result-item"><a class="result-link" href="pages/title.html"><span class="result-title">Назва фільму (демо)</span><span class="result-meta">Фільм · 2022 · Демо-запис</span><span class="result-summary">Приклад короткого підсумку доступності для обраної країни.</span></a></article>
-      <article class="result-item"><a class="result-link" href="pages/title.html"><span class="result-title">Назва серіалу (демо)</span><span class="result-meta">Серіал · 2024 · Демо-запис</span><span class="result-summary">Мовні поля наведені лише для демонстрації компонента.</span></a></article>
+      <article class="result-item">
+        <a class="result-link" href="pages/title.html">
+          <span class="result-title">Назва фільму (демо)</span>
+          <span class="result-meta">Фільм · 2022 · Демо-запис</span>
+          <span class="result-summary">Приклад короткого підсумку доступності для обраної країни.</span>
+        </a>
+      </article>
+      <article class="result-item">
+        <a class="result-link" href="pages/title.html">
+          <span class="result-title">Назва серіалу (демо)</span>
+          <span class="result-meta">Серіал · 2024 · Демо-запис</span>
+          <span class="result-summary">Мовні поля наведені лише для демонстрації компонента.</span>
+        </a>
+      </article>
     </div>
 
     <h3>Запис локалізації</h3>
     <dl class="definition-list">
       <div><dt>Аудіо</dt><dd>Українська</dd></div>
-      <div><dt>Субтитри</dt><dd>Українська</dd></div>
-      <div><dt>Тип доріжки</dt><dd>Не зазначено джерелом</dd></div>
+      <div><dt>Субтитри</dt><dd>Джерело не надало відомостей</dd></div>
+      <div><dt>Тип аудіодоріжки</dt><dd>Не зазначено джерелом</dd></div>
     </dl>
+    <p class="notice notice--info"><strong>Правило.</strong> Мова аудіо, мова субтитрів і тип аудіодоріжки — три окремі поля.</p>
+
+    <h3>Походження та повнота</h3>
+    <dl class="definition-list">
+      <div><dt>Сервіс і країна</dt><dd>Завжди належать конкретній пропозиції.</dd></div>
+      <div><dt>Час перевірки</dt><dd>Коли наш адаптер отримав відповідь.</dd></div>
+      <div><dt>Час оновлення джерелом</dt><dd>Окреме поле, якщо постачальник його надає.</dd></div>
+      <div><dt>Повнота</dt><dd>Повна, часткова або невідома — окремо для аудіо й субтитрів.</dd></div>
+    </dl>
+    <details class="record-details">
+      <summary>Приклад пояснення меж даних</summary>
+      <p>Відсутнє поле не означає відсутність локалізації. Порожній список можна трактувати як повний лише тоді, коли це гарантує контракт джерела.</p>
+    </details>
 
     <h3>Стани й повідомлення</h3>
-    <p class="notice notice--info"><strong>Інформація.</strong> Джерело повернуло мову аудіо, але не вказало тип доріжки.</p>
-    <p class="notice notice--warning"><strong>Увага.</strong> Відомості про субтитри неповні; їхня відсутність у відповіді не доводить, що субтитрів немає.</p>
-    <p class="notice notice--error"><strong>Помилка.</strong> Не вдалося отримати дані з постачальника. Повторіть запит пізніше.</p>
-    <p class="empty-state"><strong>Нічого не знайдено.</strong> Для вибраної країни, сервісу й мови збігів немає в поточній відповіді джерела.</p>
+    <p class="notice notice--info"><strong>Відомо.</strong> Джерело повернуло українську мову аудіо, але не вказало тип доріжки.</p>
+    <p class="notice notice--warning"><strong>Неповні дані.</strong> Відомості про субтитри не надані; це не означає, що субтитрів немає.</p>
+    <p class="notice notice--error"><strong>Помилка.</strong> Не вдалося отримати дані з постачальника. Стан помилки не слід показувати як відсутність локалізації.</p>
+    <p class="empty-state"><strong>Збігів не знайдено.</strong> У відповіді джерела немає творів за цими умовами. Це не підтверджує відсутність української локалізації в усьому каталозі.</p>
   </section>
 
   <section class="section-block" id="responsive" aria-labelledby="responsive-title">
@@ -148,17 +217,28 @@
 
   <section class="section-block" id="accessibility" aria-labelledby="accessibility-title">
     <h2 id="accessibility-title">Доступність</h2>
-    <p>Семантичні landmarks, labels, один link на рядок, підкреслені посилання, системний focus ring, розмір основних контролів 44px, світла/темна тема та reduced motion.</p>
+    <p>Семантичні landmarks, labels, один link на рядок, підкреслені links, системний focus ring, розмір основних контролів 44px, світла/темна тема та reduced motion.</p>
     <p>Візуальна реалізація не є сертифікатом WCAG. Повний keyboard, screen reader, zoom і browser QA ще потрібно виконати.</p>
   </section>
 
   <section class="section-block">
     <h2>Документація</h2>
     <div class="page-links">
-      <a href="../VISION.md">Vision</a><a href="../RESEARCH.md">Research</a><a href="../DESIGN-TOKENS.md">Design tokens</a><a href="../COMPONENTS.md">Components</a><a href="../ACCESSIBILITY.md">Accessibility</a><a href="../BACKLOG.md">Backlog</a>
+      <a href="../VISION.md">Vision</a>
+      <a href="../RESEARCH.md">Research</a>
+      <a href="../DATA-MODEL.md">Модель даних</a>
+      <a href="../DESIGN-TOKENS.md">Design tokens</a>
+      <a href="../COMPONENTS.md">Components</a>
+      <a href="../ACCESSIBILITY.md">Accessibility</a>
+      <a href="../BACKLOG.md">Backlog</a>
     </div>
   </section>
 </main>
-<footer class="site-footer"><div class="container"><p>Де дивитися · статична демонстрація дизайн-системи · 2026</p></div></footer>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Де дивитися · статична демонстрація дизайн-системи · 2026</p>
+  </div>
+</footer>
 </body>
 </html>
