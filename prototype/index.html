@@ -44,10 +44,10 @@
 </header>
 
 <main id="main" class="container page-content">
-  <p class="eyebrow">ДИЗАЙН-СИСТЕМА / ВЕРСІЯ 02 / 09.12.2026</p>
+  <p class="eyebrow">ДИЗАЙН-СИСТЕМА / ВЕРСІЯ 03 / 09.12.2026</p>
   <h1>Гостинний довідник</h1>
   <p class="lead measure">Інтерфейс починається не з постера. Він починається з питання: де доступний твір, у якій країні та якою мовою його можна подивитися?</p>
-  <p class="demo-note">Це візуальний каталог і статичний HTML/CSS-прототип. Пошук і фільтри не підключені до бази даних. Демонстраційні значення не є підтвердженням availability.</p>
+  <p class="demo-note">Це візуальний каталог і статичний HTML/CSS-прототип. Пошук і фільтри не підключені до бази даних. Демонстраційні значення не підтверджують реальну доступність творів.</p>
 
   <section class="section-block" aria-labelledby="pages-title">
     <h2 id="pages-title">Сторінки продукту</h2>
@@ -160,6 +160,25 @@
     </div>
     <p class="helper-text">Поля показують нативну стилістику. Вони не фільтрують демонстраційний каталог.</p>
 
+    <h3>Панель результатів</h3>
+    <div class="results-heading">
+      <div>
+        <h2>Знайдені твори</h2>
+        <p class="results-count">12 результатів</p>
+      </div>
+      <div class="results-controls">
+        <div class="field field--sort">
+          <label for="sample-sort">Сортувати</label>
+          <select id="sample-sort" disabled>
+            <option selected>За релевантністю</option>
+            <option>Від найновіших</option>
+            <option>Від найстаріших</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <p class="helper-text">Кількість — функціональна інформація про поточну видачу. Сортування доступне лише тоді, коли його підтримує реальна логіка каталогу.</p>
+
     <h3>Рядок результату</h3>
     <div class="result-list">
       <article class="result-item">
@@ -227,6 +246,7 @@
       <a href="../VISION.md">Vision</a>
       <a href="../RESEARCH.md">Research</a>
       <a href="../DATA-MODEL.md">Модель даних</a>
+      <a href="../CORE-JOURNEYS.md">Основні сценарії</a>
       <a href="../DESIGN-TOKENS.md">Design tokens</a>
       <a href="../COMPONENTS.md">Components</a>
       <a href="../ACCESSIBILITY.md">Accessibility</a>
