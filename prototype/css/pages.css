@@ -1,0 +1,19 @@
+@layer pages {
+  .page-content > h1 { margin-block-end: var(--space-4); }
+  .page-content > .lead { margin-block-end: var(--space-6); }
+  .results-heading h2 { margin-block-end: 0; }
+  .results-heading { margin-block-end: var(--space-2); max-inline-size: 62rem; }
+  .page-content > .eyebrow + h1 { margin-block-start: 0; }
+  .scenario-grid .scenario-item { min-inline-size: 0; }
+  .availability-record .definition-list { margin-block-end: var(--space-2); }
+
+  @container availability (min-width: 40rem) {
+    .availability-record .definition-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @media (max-width: 47.99rem) {
+    .definition-list { grid-template-columns: 1fr; }
+    .space-sample { grid-template-columns: 8rem minmax(0, 1fr); }
+    .results-heading { align-items: start; flex-direction: column; }
+  }
+}
