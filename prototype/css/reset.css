@@ -1,0 +1,9 @@
+@layer reset, tokens, base, layout, components, pages, utilities;
+
+@layer reset {
+  *, *::before, *::after { box-sizing: border-box; }
+  html { text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; min-block-size: 100vh; }
+  img, svg, video { max-inline-size: 100%; block-size: auto; }
+  button, input, select, textarea { font: inherit; }
+}
