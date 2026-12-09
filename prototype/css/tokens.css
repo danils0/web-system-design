@@ -1,0 +1,70 @@
+@layer tokens {
+  :root {
+    color-scheme: light dark;
+    --color-canvas: Canvas;
+    --color-text-primary: CanvasText;
+    --color-text-secondary: #555555;
+    --color-border: #8d8d8d;
+    --color-surface-muted: #f1f3f5;
+    --color-accent: #1d5a91;
+    --color-accent-contrast: #ffffff;
+    --color-success: #17633a;
+    --color-warning: #795000;
+    --color-error: #9e2626;
+    --color-info: #1d5a91;
+
+    --font-body: system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-mono: ui-monospace, "Cascadia Code", "Segoe UI Mono", monospace;
+
+    --space-0: 0;
+    --space-1: .25rem;
+    --space-2: .5rem;
+    --space-3: .75rem;
+    --space-4: 1rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+
+    --container-page: 76rem;
+    --container-copy: 68ch;
+    --radius-control: .25rem;
+    --border-width: 1px;
+    --shadow-none: none;
+    --focus-width: 3px;
+    --focus-offset: 3px;
+    --transition-quick: 120ms;
+    --z-base: 0;
+    --z-header: 10;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-text-secondary: #c4c4c4;
+      --color-border: #626262;
+      --color-surface-muted: #24282c;
+      --color-accent: #a7cff3;
+      --color-accent-contrast: #172636;
+      --color-success: #91d6aa;
+      --color-warning: #f2ca78;
+      --color-error: #ff9b94;
+      --color-info: #a7cff3;
+    }
+  }
+
+  @media (forced-colors: active) {
+    :root {
+      --color-canvas: Canvas;
+      --color-text-primary: CanvasText;
+      --color-text-secondary: CanvasText;
+      --color-border: ButtonText;
+      --color-surface-muted: Canvas;
+      --color-accent: LinkText;
+      --color-accent-contrast: Canvas;
+      --color-success: CanvasText;
+      --color-warning: CanvasText;
+      --color-error: CanvasText;
+      --color-info: CanvasText;
+    }
+  }
+}
